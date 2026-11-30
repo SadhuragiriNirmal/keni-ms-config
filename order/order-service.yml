@@ -2,7 +2,7 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/orderdb?createDatabaseIfNotExist=true
     username: root
-    password: root@1234
+    password: '{cipher}AQB+NEsCfMc1pDnxkkdpnPDhi2Kqd8BTYzrAdo+Z3pwR5pAQFV2OnbMwbrrT0q5xePH/jwyFjPQCrt4Cq6VDBKdG2Fce/N0C0TokrSdN3lcONxNSenUNnD0jmySUlWJM+GIUhflfgm/43Q7LptXSKTqu4kS3Q50AOMbcnCdInLnnwYFUwfzmYhg1+UJ8RBnG11+GU4N4epGBkPMMzqFxumBuVAe0JcNPKi2e5K7oV4VZKkrBlYgdO2kh9gUlx7ba9ylNkvUQHVq03+As6zwImN86to4ESMsgbWSguGB1B52YH2e6IkfiIf67j/UxR+epWRQCb8bS+Y9c5qsoGlW3pjiH/fMovV/462AEDdKNjv4AH7ajxy3KN4g/AwCQFkTedYQ='
     driver-class-name: com.mysql.cj.jdbc.Driver
   jpa:
     hibernate:
