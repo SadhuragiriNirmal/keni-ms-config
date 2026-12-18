@@ -2,7 +2,7 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/userdb?createDatabaseIfNotExist=true
     username: root
-    password: root
+    password: '{cipher}AQAurkUyYOz06f6dEQB/rtAO5rQeR2N55jAaHXOEza+/9+oclqUSGYoZlGu5fOqIOUD8m/EwOD7x52Ej3O9XnIsXMTfzWkwEG2ZPuGmhFb4R1FntPFjQQaCj48lq9aMPDmmAq1rU5PuEv6/5KI3gObCmrtV6WJKl6GWqJCdP39qbQF1A3WEtwQIpF7KQszSMvuFtFxQYwVrfmJK/AidbYq3sCZIJCMri9EnkNybNCDQf1vQfVrNcyiuKe1Ci+j1laBhP8iqOo0TklL+zHBvFYrmHuAy3IxdLwO9aHLs8qTesm4qINXnFgDsYVxDwArL5jd8bSnTkmdnqgnsknGbbv6uBsxM03OWGuVSANEep5VpeKJGe1Tb6dYSX7sg/E0hnRjI='
     driver-class-name: com.mysql.cj.jdbc.Driver
   jpa:
     hibernate:
